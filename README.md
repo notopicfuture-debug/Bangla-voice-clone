@@ -1,20 +1,25 @@
-# Bangla Voice Clone (Free starter)
+# Bangla Voice Clone
 
-A mobile-friendly Google Colab workflow for experimenting with Bengali voice cloning using your own reference recording.
+A Google Colab notebook for zero-shot Bengali voice cloning using a user-provided reference recording and the F5-TTS OpenBible Bengali checkpoint.
 
-## What this repository contains
-- `Bangla_Voice_Clone_Colab.ipynb`: open this notebook in Google Colab and run cells from top to bottom.
-- `README.md`: setup notes and important limitations.
+## Open the notebook
+[Open directly in Google Colab](https://colab.research.google.com/github/notopicfuture-debug/Bangla-voice-clone/blob/main/Bangla_Voice_Clone_Colab.ipynb)
 
-## Start on Android
-1. Open the notebook: https://colab.research.google.com/github/notopicfuture-debug/Bangla-voice-clone/blob/main/Bangla_Voice_Clone_Colab.ipynb
-2. In Colab, choose **Runtime → Change runtime type → T4 GPU** if available.
-3. Run the setup cells, then upload a clean voice sample and enter its exact transcript plus the Bengali text you want spoken.
-4. Download the generated audio from the notebook output.
+## Android setup
+1. Open the Colab link above in Chrome.
+2. Sign in to Google if asked.
+3. Select Runtime → Change runtime type → T4 GPU (if available).
+4. Run each cell from top to bottom.
+5. Upload a clear 5–10 second recording of your own voice, type the exact transcript, then enter the Bengali script.
+6. Listen to and download the generated WAV audio.
 
-## Important
-- Colab's free GPU is not guaranteed and sessions can disconnect.
-- Voice cloning quality and Bengali support depend on the selected model/checkpoint. Do not assume the default F5-TTS checkpoint is a Bengali model.
-- Before publishing or monetizing generated audio, verify the exact model/checkpoint license and comply with its attribution/share-alike terms if applicable.
-- Use only a voice you own or have clear permission to clone. Do not use it to impersonate or deceive.
-- This is a starter workflow; we will validate a Bengali-capable checkpoint before treating the output as production-ready.
+## Model and license
+This notebook uses `multilingual-tts/F5-TTS-OpenBible-Bengali`, a Bengali zero-shot TTS checkpoint. Its Hugging Face model card lists the license as **CC BY-SA 4.0**. Read and comply with the attribution and ShareAlike terms before redistributing model-derived material or publishing a project based on it. Cite OpenBibleTTS and the model contributors as described by the model card.
+
+Model card: https://huggingface.co/multilingual-tts/F5-TTS-OpenBible-Bengali
+
+## Limitations
+- Colab's free GPU is not guaranteed; CPU generation may be very slow.
+- The notebook has not been run against your personal recording yet. Audio quality and Bengali pronunciation must be checked by listening.
+- Use only your own voice or a voice you have explicit permission to clone. Never impersonate or deceive.
+- Output is WAV; it can be converted to MP3 in a later step.
